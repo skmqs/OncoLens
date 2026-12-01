@@ -1,0 +1,50 @@
+{
+  "logistic_regression": {
+    "matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "labels": [
+      "malignant",
+      "benign"
+    ]
+  },
+  "random_forest": {
+    "matrix": [
+      [
+        39,
+        3
+      ],
+      [
+        2,
+        70
+      ]
+    ],
+    "labels": [
+      "malignant",
+      "benign"
+    ]
+  },
+  "svm": {
+    "matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "labels": [
+      "malignant",
+      "benign"
+    ]
+  }
+}
